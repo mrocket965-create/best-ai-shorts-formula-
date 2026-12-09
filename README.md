@@ -1,3 +1,9 @@
+![make.fun bounty](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703.svg)
+![make.fun rank](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/mrocket965-create/best-ai-shorts-formula-/rank.svg)
+![make.fun reward](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/mrocket965-create/best-ai-shorts-formula-/reward.svg)
+
+Entry for the [Best AI Shorts Formula bounty on make.fun](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703).
+
 # The 2-Second Debt: A Repeatable AI Shorts Formula
 
 My rule is simple: a Short does not begin with an introduction. It begins with a debt. In the first two seconds, the viewer must see a result they cannot explain and hear a promise that will only be paid at the end. Every five seconds, I pay part of that debt and create a smaller one. The final payoff must answer the opening question and immediately open the next episode.
